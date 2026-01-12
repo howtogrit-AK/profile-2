@@ -1,0 +1,7 @@
+{
+  "name": "Startup Persona AI",
+  "description": "Transform your portrait into a professional IT startup persona using Gemini AI (Nano Banana). Keeps your face while upgrading your outfit and background.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
